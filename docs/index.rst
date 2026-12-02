@@ -26,10 +26,15 @@ CLiC User Guide
 
 .. toctree::
    :maxdepth: 1
+   :caption: Corpus Creation
+
+   corpuscreation/intro
+
+.. toctree::
+   :maxdepth: 1
    :caption: Advanced topics
 
    advanced/api_usage
-   advanced/adding_corpora
    advanced/development
    advanced/production
 
