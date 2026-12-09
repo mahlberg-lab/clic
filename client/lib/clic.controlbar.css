@@ -370,3 +370,7 @@ body.iframe #control-bar + .handle {
     letter-spacing: 0.4rem;
     text-indent: 0.4rem;
 }
+
+#ctlb-corpus-creation {
+    background-color: #0e345e6e;
+}

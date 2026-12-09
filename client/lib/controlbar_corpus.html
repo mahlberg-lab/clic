@@ -1,7 +1,7 @@
   <details data-name="corpus">
-    <summary><a href="/corpus" title="Edit new and existing texts and inspect clictagger region tags">Corpus creation</a></summary>
+    <summary><a id="ctlb-corpus-creation" href="/corpus" title="Edit new and existing texts and inspect clictagger region tags">Corpus preparation</a></summary>
     <form>
-
+    <h4><span>Individual text processing</span></h4>
     <div class="button-group">
       <button data-ctlb-command="load_from_file">Load text from file</button>
     </div>
@@ -94,13 +94,14 @@
     <div class="button-group">
       <button id="ctlb-corpus-recalc-regions" data-cm-command="recalc-regions" disabled="disabled">Recalculate regions</button>
     </div>
-
+    
     <h4><span>Save</span></h4>
 
     <div class="button-group">
       <button data-ctlb-command="save_content">Save text to file</button>
     </div>
 
+    <h4><span>Corpus upload</span></h4>
     <p>To add texts into CLiC, you need to <a href="https://github.com/mahlberg-lab/corpora">open a pull request</a>.</p>
 
       <input type="submit" aria-label="submit" style="display: none;">
