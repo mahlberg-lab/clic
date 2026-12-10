@@ -17,7 +17,7 @@ body.iframe #control-bar + .handle {
 }
 
 #control-bar a {
-    color: #154D84;
+    color: #0e345e;    
 }
 
 #control-bar a:hover {
@@ -95,6 +95,7 @@ body.iframe #control-bar + .handle {
     font-size: 1.5rem;
     list-style: none;
     cursor: pointer;
+    font-weight: 300;
 }
 #control-bar summary::-webkit-details-marker {
     display: none;
@@ -115,7 +116,9 @@ body.iframe #control-bar + .handle {
 }
 
 #control-bar details[open] > summary > a {
-    background: #CCC;
+    background: #0e345e;
+    color: white;
+    font-weight: 500;
 }
 
 #control-bar details > summary + * {
@@ -369,8 +372,4 @@ body.iframe #control-bar + .handle {
     /* NB: Need both to preserve center-alignment */
     letter-spacing: 0.4rem;
     text-indent: 0.4rem;
-}
-
-#ctlb-corpus-creation {
-    background-color: #0e345e6e;
 }
