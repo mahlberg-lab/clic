@@ -9,8 +9,8 @@ Klaus Hoogestraat
 
 Postal address
 Datenschutzbeauftragter FAU
-c/o ITM Gesellschaft für IT-Management mbH
-Bürgerstraße 81
+ITM Management & Consulting GmbH 
+Bürgerstraße 81 
 01127 Dresden
 Phone: +49 9131 85-25860
 EMail: datenschutzbeauftragter@fau.de
