@@ -13,13 +13,13 @@ CLiC User Guide
    cliccorpora
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Analysis tabs
+   :maxdepth: 1
+   :caption: Tools
 
    clicanalysis/index
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
    :caption: Advanced topics
 
    advanced/index

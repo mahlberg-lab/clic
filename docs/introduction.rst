@@ -35,7 +35,7 @@ Navigating the interface
 ------------------------
 
 The CLiC landing page shows a rotating summary of the CLiC corpora.
-The sidebar menu on the right provides access to all analysis functions.
+The sidebar menu on the right provides access to all tools providing analysis and preparation functions.
 You can open and close it by clicking the menu icon in the top right
 corner.
 
@@ -45,15 +45,11 @@ corner.
    Open and close the sidebar menu by clicking the menu icon in
    the top right corner
 
-The sidebar contains the following analysis tabs:
+The sidebar contains the following tool tabs:
 
-- **Concordance** -- search for words and phrases
-- **FlexiConc** -- flexible reproducible concordance algorithms
-- **Subsets** -- explore text categories
-- **Clusters** -- find repeated sequences
-- **Keywords** -- compare corpora
-- **Counts** -- get word and chapter counts
-- **Texts** -- read full texts
+.. include:: /clicanalysis/index.rst
+   :start-after: .. overview-start
+   :end-before: .. overview-end
 
 Each tab is documented in its own section of this guide. Clicking the
 CLiC logo returns you to the landing page.
@@ -74,7 +70,7 @@ The top row of the sidebar shows buttons common to all tabs:
   settings.
 - **Clear** -- reset the search settings and any tag columns (identical
   to clicking the CLiC logo).
-- **Help** -- open this user guide.
+- **User Guide** -- open this user guide.
 
 For both Load and Merge, the results must be compatible, i.e. based on
 the same node word.
