@@ -13,30 +13,16 @@ CLiC User Guide
    cliccorpora
 
 .. toctree::
-   :maxdepth: 1
+   :maxdepth: 2
    :caption: Analysis tabs
 
-   clicanalysis/concordance
-   clicanalysis/flexiconc
-   clicanalysis/subsets
-   clicanalysis/ngrams
-   clicanalysis/keywords
-   clicanalysis/counts
-   clicanalysis/texts
+   clicanalysis/index
 
 .. toctree::
-   :maxdepth: 1
-   :caption: Corpus Creation
-
-   corpuscreation/intro
-
-.. toctree::
-   :maxdepth: 1
+   :maxdepth: 2
    :caption: Advanced topics
 
-   advanced/api_usage
-   advanced/development
-   advanced/production
+   advanced/index
 
 .. toctree::
    :maxdepth: 1
