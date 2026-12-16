@@ -22,7 +22,10 @@ CLiC User Guide
    :maxdepth: 1
    :caption: Advanced topics
 
-   advanced/index
+   advanced/api_usage
+   advanced/development
+   advanced/production
+   module/modules
 
 .. toctree::
    :maxdepth: 1
