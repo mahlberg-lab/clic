@@ -1,12 +1,13 @@
 Texts
-**************
+****************************
 
-Tool
-===========
+Getting started
+===================================
 
 .. include:: description.inc
+    :end-before: .. help-only    
 
-Use Case
-==========
+Further information
+=================================
 
 .. include:: use_case.inc

@@ -1,3 +1,7 @@
+## 3.0.0 (2027-01-__)
+
+* Corpus Preparation and integration
+
 ## 2.3.1 (2020-03-24)
 
 * Upgrade FlexiConc to 0.1.4

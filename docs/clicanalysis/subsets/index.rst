@@ -1,12 +1,12 @@
 Subsets
-**************
+******************************
 
-Tool
-=============
+Getting started
+==========================
 
 .. include:: description.inc
-
-Use Case
-============
+    :end-before: .. help-only    
+Further information
+==========================
 
 .. include:: use_case.inc

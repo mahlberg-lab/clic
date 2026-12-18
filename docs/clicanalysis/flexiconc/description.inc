@@ -1,56 +1,59 @@
+FlexiConc is CLiC's tool for analysing a :term:`concordance` step by step. You run a
+query, apply :term:`algorithms <algorithm>` that select, order or group the
+lines, and keep track of your analysis in an :term:`analysis tree`.
 
-**'FlexiConc'** is a Python library developed to support corpus linguists
-by supporting the analysis of concordances. CLiC incorporates FlexiConc
-functionality in a dedicated analysis tab.
+Run a query
+-----------
 
-Starting FlexiConc
+The query window works like the one in the Concordance tab: corpus, subsets,
+search terms, wildcards and 'Whole phrase' / 'Any word'. Running the query
+gives you the starting concordance, which is the first branch of your analysis.
+
+Choose algorithms
+-----------------
+
+Click **'add algorithm'** to see all available algorithms. Scroll down or use
+the search bar to find one by name. Each algorithm does one of three things:
+
+* **Selecting:** keep only the lines that meet your criteria, for example
+  metadata or a word at a given position.
+* **Ordering:** sort or rank the lines.
+* **Grouping:** organise the lines into groups, by explicit criteria or by
+  similarity.
+
+Work with branches
 ------------------
 
-After selecting FlexiConc in the sidebar, the initial query window looks
-identical to the one in the Concordance tab, with some additional buttons
-underneath.
+Each algorithm you add becomes a new step on the current :term:`branch`. Branches are
+numbered in the order you create them.
 
-.. _flexiclic_query:
-.. figure:: ../../images/flexiclic_query.png
+* Click the **tree symbol** to see an overview of all branches. Click the
+  number at the end of a branch to go to it.
+* Click the **plus sign** next to the tree symbol to start a new top-level
+  branch.
+* Click the **branch symbol** at the bottom of a step to start a new branch
+  containing all steps up to and including that one.
+* Use the menu below **'add algorithm'** to give a branch a name. This stores
+  a copy under that name. :term:`Named paths <named path>` cannot be changed
+  afterwards.
 
-   Query in FlexiConc mode in CLiC
+Add annotations
+---------------
 
-The query options (corpus selection, subsets, search terms, wildcards,
-whole phrase/any word) work the same as in the :ref:`Concordance` tab.
+The :term:`annotation` toolbar below the query window adds information that
+algorithms can use: :term:`similarity scores <similarity score>` (used for
+clustering lines) and :term:`part-of-speech tags <POS tag>` (used like words in
+algorithms that work on tokens).
 
-Search results
-^^^^^^^^^^^^^^
+Save and load your analysis
+---------------------------
 
-In the screenshot above, we are searching the 19C corpus of 19th century
-English novels. We focus on non-quotes – all parts of the text that are
-not part of a character's direct speech. Within this subset, the search
-terms are cheeks, cheek, neck, fingers, and ear. These are examples of
-body-part nouns that appear in the mid-level frequency range in this
-corpus. Thus, neither of them is extremely common or infrequent.
-Searching for any word ensures that all terms are searched separately,
-rather than searching for the rather nonsensical string "cheeks cheek
-neck fingers ear" as a sequence. The resulting concordance view looks
-like this:
+In the tree view, **'save to file'** downloads your whole analysis as a file.
+Use **'load'** to restore it later or to share it with others.
 
-.. _flexiclic_first_result:
-.. figure:: ../../images/flexiclic_first_result.png
+.. help-only
 
-   Initial concordance in FlexiConc mode
+Further reading
+---------------
 
-Concordancing strategies
-------------------------
-
-FlexiConc takes the query result as input and allows you to perform
-different steps, which are operationalized as *algorithms*.
-
-Each FlexiConc algorithm performs an operation that belongs to one of
-three central categories:
-
-1. **Selecting** -- focus on specific subsets of concordance lines based
-   on a variety of criteria, including metadata categories and contextual
-   keywords.
-2. **Ordering** -- arrange concordance lines by sorting or ranking them,
-   using numeric preference scores to prioritize those of interest.
-3. **Grouping** -- organize lines into groups by applying explicit
-   partitioning criteria or through clustering based on similarity
-   measures.
+`FlexiConc further readings <https://clic.readthedocs.io/en/latest/clicanalysis/flexiconc/index.html#use-case>`__

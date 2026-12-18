@@ -1,25 +1,42 @@
+===============
 CLiC User Guide
 ===============
 
-.. toctree::
-   :maxdepth: 1
 
-   introduction
+.. include:: introduction.inc
+
+New in CLiC
+---------------
+
+.. include:: whatsnew/whatsnew-3-0.inc
+
+See :ref:`What's new <whatsnew-3-0>` for more.
+
+Overview
+========
 
 .. toctree::
-   :maxdepth: 1
-   :caption: The CLiC corpora
+   :hidden:
 
    cliccorpora
 
 .. toctree::
-   :maxdepth: 1
+   :maxdepth: 3
    :caption: Tools
 
-   clicanalysis/index
+   clicanalysis/concordance/index
+   clicanalysis/flexiconc/index
+   clicanalysis/subsets/index
+   clicanalysis/ngrams/index
+   clicanalysis/keywords/index
+   clicanalysis/counts/index
+   clicanalysis/texts/index
+   clicanalysis/corpuspreparation/index
+
+
 
 .. toctree::
-   :maxdepth: 1
+   :maxdepth: 3
    :caption: Advanced topics
 
    advanced/api_usage
@@ -34,10 +51,10 @@ CLiC User Guide
 
 .. toctree::
    :caption: Appendices
-   :maxdepth: 1
+   :maxdepth: 2
 
    appendices
-   whatsnew
+   whatsnew/whatsnew
    references
    image_sources
    policies

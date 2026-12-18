@@ -1,8 +1,59 @@
+Starting FlexiConc
+------------------
+
+After selecting FlexiConc in the sidebar, the initial query window looks
+identical to the one in the Concordance tab, with some additional buttons
+underneath.
+
+.. _flexiclic_query:
+.. figure:: ../../images/flexiclic_query.png
+
+   Query in FlexiConc mode in CLiC
+
+The query options (corpus selection, subsets, search terms, wildcards,
+whole phrase/any word) work the same as in the :ref:`Concordance` tab.
+
+Search results
+^^^^^^^^^^^^^^
+
+In the screenshot above, we are searching the 19C corpus of 19th century
+English novels. We focus on non-quotes – all parts of the text that are
+not part of a character's direct speech. Within this subset, the search
+terms are cheeks, cheek, neck, fingers, and ear. These are examples of
+body-part nouns that appear in the mid-level frequency range in this
+corpus. Thus, neither of them is extremely common or infrequent.
+Searching for any word ensures that all terms are searched separately,
+rather than searching for the rather nonsensical string "cheeks cheek
+neck fingers ear" as a sequence. The resulting concordance view looks
+like this:
+
+.. _flexiclic_first_result:
+.. figure:: ../../images/flexiclic_first_result.png
+
+   Initial concordance in FlexiConc mode
+
+Concordancing strategies
+------------------------
+
+FlexiConc takes the query result as input and allows you to perform
+different steps, which are operationalized as :term:`algorithms <algorithm>`.
+
+Each FlexiConc algorithm performs an operation that belongs to one of
+three central categories:
+
+1. **Selecting** -- focus on specific subsets of concordance lines based
+   on a variety of criteria, including metadata categories and contextual
+   keywords.
+2. **Ordering** -- arrange concordance lines by sorting or ranking them,
+   using numeric preference scores to prioritize those of interest.
+3. **Grouping** -- organize lines into groups by applying explicit
+   partitioning criteria or through clustering based on similarity
+   measures.
 
 Analysis tree
 -------------
 
-FlexiConc organizes the concordancing process in an analysis tree.
+FlexiConc organizes the concordancing process in an :term:`analysis tree`.
 Algorithms can be applied sequentially in a hierarchical structure,
 meaning that you can 'branch off' the analysis on any level. For
 instance, you can apply a sorting algorithm to a subset, which results
@@ -10,13 +61,13 @@ in only that subset being sorted. Alternatively, you can apply the same
 sorting algorithm to the concordance lines that you obtained the subset
 from, which would lead to all lines within that view being sorted.
 
-By default, your analysis has one branch, which is started when you run
+By default, your analysis has one :term:`branch`, which is started when you run
 the query, and is represented by the button with the number 1 next to
 the tree symbol. Clicking on the tree symbol takes you to an overview of
 the entire analysis tree:
 
 .. _flexiclic_tree:
-.. figure:: ../images/flexiclic_tree.png
+.. figure:: ../../images/flexiclic_tree.png
 
    Analysis tree
 
@@ -100,11 +151,11 @@ number automatically counts up in the order of branch creation. This is
 a useful default, as the numbering then serves as a record of the order
 in which your analysis gradually built up. However, there are cases
 where the numbering isn't enough to keep track of your results. You can
-therefore create a named path for any given branch by using the menu
+therefore create a :term:`named path` for any given branch by using the menu
 below the ``Add algorithm`` button:
 
 .. _flexiclic_named_path:
-.. figure:: ../images/flexiclic_named_path.png
+.. figure:: ../../images/flexiclic_named_path.png
 
    Naming a path
 
@@ -122,14 +173,14 @@ Named paths are also displayed in the tree view. Below, you can see that
 algorithm steps:
 
 .. _flexiclic_named_path_tree:
-.. figure:: ../images/flexiclic_named_path_tree.png
+.. figure:: ../../images/flexiclic_named_path_tree.png
 
    Named path in the tree view
 
 Annotations
 -----------
 
-Annotations are automatic analyses of the concordance data that are
+:term:`Annotations <annotation>` are automatic analyses of the concordance data that are
 added to the concordance through some external source of information.
 Once added, you can use annotations in various algorithms. You can find
 the annotations in the add annotation toolbar located right below the

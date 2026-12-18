@@ -47,9 +47,7 @@ corner.
 
 The sidebar contains the following tool tabs:
 
-.. include:: /clicanalysis/index.rst
-   :start-after: .. overview-start
-   :end-before: .. overview-end
+.. include:: /clicanalysis/overview.inc
 
 Each tab is documented in its own section of this guide. Clicking the
 CLiC logo returns you to the landing page.

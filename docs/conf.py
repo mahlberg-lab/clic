@@ -31,11 +31,11 @@ copyright = '%d, Michaela Mahlberg, Viola Wiegand, Jamie Lentin & Anthony Hennes
 author = 'Michaela Mahlberg, Viola Wiegand, Jamie Lentin & Anthony Hennessey'
 
 # The short X.Y version
-version = os.environ.get("READTHEDOCS_VERSION", None)
+version = os.environ.get("READTHEDOCS_VERSION") or "development"
 if not version:
     version = subprocess.check_output("git rev-parse --abbrev-ref HEAD".split()).decode('utf8').strip()
 # The full version, including alpha/beta/rc tags
-release = os.environ.get("READTHEDOCS_VERSION_NAME", None)
+release = os.environ.get("READTHEDOCS_VERSION_NAME") or "development"
 if not release:
     release = subprocess.check_output("git describe --abbrev=0".split()).decode('utf8').strip()
 
@@ -54,11 +54,21 @@ extensions = [
     'sphinx.ext.autosectionlabel',
     'sphinx.ext.extlinks',
     'sphinxcontrib.youtube',
+    "hoverxref.extension",
 ]
 suppress_warnings = ['autosectionlabel.*']  # Tries to generate duplicate labels
 
 extlinks = {'github':
 ('https://github.com/mahlberg-lab/clic/blob/HEAD/%s', None)}
+
+# tooltip hover extension
+
+hoverxref_auto_ref = False
+hoverxref_roles = ["term"]
+hoverxref_role_types = {
+    "term": "tooltip",
+}
+
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['ntemplates']
@@ -82,7 +92,8 @@ language = "en"
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = ['lib', 'lib64']
+
+exclude_patterns = ['lib', 'lib64',"_build", "Thumbs.db", ".DS_Store", ".venv"]
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = None
@@ -102,9 +113,9 @@ html_theme = 'alabaster'
 # documentation.
 #
 html_theme_options = {
-    "sidebar_collapse": False,
-    "collapse_navigation": False,
-    "navigation_depth": 2,
+    "titles_only": False,
+    "navigation_depth": -1, 
+    "fixed_sidebar": True,
 }
 
 # Add any paths that contain custom static files (such as style sheets) here,

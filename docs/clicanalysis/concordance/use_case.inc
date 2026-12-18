@@ -1,7 +1,57 @@
+How search terms are processed
+------------------------------
+
+From CLiC 2.0 onwards, tokenisation is based on the Unicode standard rules
+(Unicode word boundaries, implemented with the [ICU]_ library). It is used
+both for queries and for importing books.
+
+We consider a boundary mark to be a word boundary if:
+
+* The [ICU]_ library describes it as the end of a word, e.g. ``jump``, or of a
+  number, e.g. ``32.3``.
+* It is a single hyphen character surrounded by alphanumeric characters.
+* It is an apostrophe preceded by ``s``, e.g. ``3 days' work``.
+* It is one of a whitelist of words preceded by an apostrophe, e.g. ``'tis``.
+
+Two hyphens separate words. For example, *Char--lotte* in *Oliver Twist*
+(OT.c6.p20), "Oliver's gone mad! Char--lotte!", counts as two tokens.
+
+For the detailed technical documentation and more examples, see
+:mod:`clic.tokenizer`.
+
+Wildcards in detail
+-------------------
+
+CLiC 2.0 and onwards supports :term:`wildcards <wildcard>`:
+
+* ``*`` means "zero or more characters". Placing ``*`` at the end of the
+  sequence ``can`` serves as a placeholder for any sequence of characters (or
+  none) and therefore retrieves all instances of words starting with this
+  sequence, including ``can``, ``cannot`` and ``can't`` (but also ``candle``,
+  ``candles``, ``candlestick`` etc.).
+
+  ``*`` in ``with * hands`` serves as a placeholder for any word token
+  between ``with`` and ``hands``, retrieving sequences like ``with her hands``,
+  ``with his hands``, ``with their hands``, ``with both hands``,
+  ``with clean hands`` etc.
+
+* ``?`` means "one" (exactly one character).
+
+Searching for punctuation
+-------------------------
+
+The search will only retrieve valid tokens according to the rules above. This
+means that the search will ignore punctuation in your search query, and
+searching for a punctuation sign alone will not retrieve any results.
+
+If your research focuses on punctuation markers, you can work around this
+with the :ref:`filter-rows` option under Results, which lets you filter the
+concordance rows by any character sequence, including punctuation.
+
 Co-text
 -------
 
-The maximum number of words in the co-text is set at 10 on either side
+The maximum number of words in the :term:`co-text` is set at 10 on either side
 in a concordance (depending on the length of the words and the size of
 the screen you might see fewer). You can see the full chapter view by
 clicking on **'in bk.' (in book) button** at the end of any row (see
@@ -29,11 +79,13 @@ Results
 These options allow you to adjust the way the concordance output is
 displayed.
 
+.. _filter-rows:
+
 Filter rows
 ^^^^^^^^^^^
 
 This filter option lets you filter the concordance output by the rows
-that contain a particular sequence of letters (both in the node and
+that contain a particular sequence of letters (both in the :term:`node` and
 co-text). For example, searching for ``hands`` in *Oliver Twist* yields 124
 results; when we use the option **'filter rows'** and search for
 ``pockets``, this is filtered down to 8 results as illustrated in :numref:`figure-analysis-concordance-results-filter`.
@@ -50,14 +102,14 @@ concordance of ``head`` in *Oliver Twist* for ``eat`` yields both
 occurrences of the verb ``eat``, and the instance ``threatened``, which
 contains the same sequence of letters (see :numref:`figure-analysis-concordance-results-filtersequence`).
 
-The filter function is cruder than the KWICGrouper; it can be usefully
+The filter function is cruder than the :term:`KWICGrouper`; it can be usefully
 applied to filter down a large set of results before you do a more
 fine-grained categorisation. You might want to filter down the results
 to rows containing similar word forms. For example, filtering for ``girl``
 will also retrieve rows containing ``girlish`` and ``girls``. Moreover,
 unlike the main concordance search and the KWICGrouper, the filter lets
 you search for particular types of punctuation (e.g. round brackets used
-in suspensions).
+in :term:`suspensions <suspension>`).
 
 .. _figure-analysis-concordance-results-filtersequence:
 .. figure:: ../../images/figure-analysis-concordance-results-filtersequence.png
@@ -128,7 +180,7 @@ results from *Barnaby Rudge (BR)* come first – and then ordered by the
 co-text on the right.
 
 .. _figure-analysis-concordance-sorting-fireplacecombined:
-.. figure:: ../images/figure-analysis-concordance-sorting-fireplacecombined.png
+.. figure:: ../../images/figure-analysis-concordance-sorting-fireplacecombined.png
 
    Concordance of fireplace in DNov (Dickens's Novels) –
    first ordered by book, then by the first word on the right

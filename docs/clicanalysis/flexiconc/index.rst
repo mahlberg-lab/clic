@@ -1,12 +1,11 @@
 FlexiConc
-****************
+************************
 
-Tool
-============
-
+Getting started
+========================================
 .. include:: description.inc
+    :end-before: .. help-only    
 
-Use Case
-===========
-
+Further options
+======================================
 .. include:: use_case.inc

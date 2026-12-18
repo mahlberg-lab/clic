@@ -1,25 +1,3 @@
-.. _whatsnew:
-
-What's new
-==========
-
-What's new in CLiC 2.3
-----------------------
-
-- CLiC has moved to `clic-fiction.com <https://clic-fiction.com>`_.
-- New **FlexiConc** tab for flexible reproducible concordance algorithms
-  (see :ref:`FlexiConc`).
-- New **DE19** corpus: German 19th Century Reference Corpus (33 texts),
-  compiled for the *Reading Concordances in the 21st Century* project.
-
-What's new in CLiC 2.1
-----------------------
-
-CLiC v2.1 adds features to improve the accessibility of the website and
-share more about the website's policies with the users.
-
-What's new in CLiC 2.0
-----------------------
 
 There have been major changes to the back-end as the underlying database
 infrastructure has been replaced. For further technical details of this
@@ -44,7 +22,7 @@ aware of are:
   :ref:`The CLiC corpora`.
 
   .. _figure-landing-page-2_0_0_19C:
-  .. figure:: images/figure-landing-page-2_0_0_19C.png
+  .. figure:: ../images/figure-landing-page-2_0_0_19C.png
 
      The CLiC home screen with the menu in the side panel on
      the right

@@ -1,74 +1,72 @@
-
-Clicking onto the **'Concordance'** tab will take you to the concordance
-view. In order to create a concordance, you will need to select a corpus
-to search in (see :ref:`The CLiC corpora`).
+In order to create a concordance, you need to select a corpus to search in
+(see `The CLiC corpora <https://clic.readthedocs.io/en/latest/cliccorpora.html>`__).
 
 Search the corpora
 ------------------
 
-This is where you select a corpus to search in. The
-selection is very flexible and lets you pick a pre-defined corpus (see :ref:`The CLiC corpora`)
-or choose your own subcorpus – with any of the books available in CLiC.
+Select the corpus to search in. You can pick a pre-defined corpus or build
+your own subcorpus from any of the books available in CLiC.
 
 Only in subsets
 ---------------
 
-Here you can decide whether you want to search through 'all text' – the
-whole book(s) – or just one of the subsets: 'short suspensions', 'long
-suspensions', 'quotes' and 'non-quotes' (see :ref:`The CLiC corpora`).
+Search through 'All text' (the whole book or books) or limit the search to one
+subset: :term:`'Short Suspensions' <short-suspension>`,
+:term:`'Long Suspensions' <long-suspension>`, :term:`'Quotes' <quotes>` or
+:term:`'Non-Quotes' <non-quotes>`.
+
+.. _search-for-terms:
 
 Search for terms
 ----------------
 
-This is the fundamental parameter of the concordance search – it lets
-you determine the node word or phrase that forms the basis of the
-concordance.
+Enter the :term:`node` word or phrase that the concordance is built around.
 
-The tokenisation from CLiC 2.0 onwards is based on unicode standard rules
-(i.e. Unicode word boundaries implemented with the [ICU]_ library), used
-both for queries and importing books.
+Use :term:`wildcards <wildcard>` to search for patterns:
 
-We consider a boundary mark to be a word-boundary if...
+* ``*`` stands for any number of characters, or a whole word. ``can*`` finds
+  ``can``, ``cannot``, ``can't`` and ``candle``. ``with * hands`` finds
+  ``with her hands``, ``with both hands`` and so on.
+* ``?`` stands for exactly one character.
 
-* The [ICU]_ library describes it as at the end of a word, e.g. ``jump`` or number, e.g. ``32.3``.
-* It is a single hyphen character surrounded by alpha-numeric characters.
-* It is an apostrophe preceded with ``s``, e.g. ``3 days' work``.
-* It is one of a whitelist of words preceded with an apostrophe, e.g. ``'tis``.
-
-CLiC 2.0 and onwards supports **wildcards**:
-
-* ``*`` means "zero or more characters", for example:
-
-  Placing * at the end of a the sequence ``can`` serves as a placeholder for
-  any sequence of characters (or zero) and therefore retrieves all instances of
-  words starting with this sequence, including ``can``, ``cannot`` and ``can't``
-  (but also ``candle``, ``candles``, ``candlestick`` etc.)
-
-  ``*`` in ``with * hands`` serves as a placeholder for any word token
-  between ``with`` and ``hands``, retrieving sequences like ``with her hands``,
-  ``with his hands``, ``with their hands``, ``with both hands``,
-  ``with clean hands`` etc.
-
-* ``?`` means "one"
-
-The search will only retrieve valid tokens according to the rules above.
-This means that the search will ignore punctuation in your search query,
-and searching for a punctuation sign alone will not retrieve any results.
-If your research focuses on punctuation markers you can evade this issue
-by using the filter function in the subset tab: Go to the subset tab,
-select the relevant subset, for example non-quotes, and filter the rows
-to the punctuation marker of interest.
-
-Two hyphens separate words: for example, *Char--lotte* in Oliver
-Twist (OT.c6.p20) "Oliver's gone mad! Char--lotte!" counts as two
-tokens.
-
-For the detailed technical documentation and more examples see :mod:`clic.tokenizer`.
+Punctuation in your query is ignored, so searching for punctuation alone
+returns nothing. To study punctuation, use the **'filter rows'** option in the
+results options instead.
 
 'Whole phrase' or 'Any word'
 ----------------------------
 
-When you have entered several terms, you need to specify whether it is
-to be searched as one phrase (equivalent to using double quotes in a
-search engine, e.g. *dense fog*) or any of the words individually
-(*dense* and *fog*).
+If you enter several terms, choose whether to search for them as one phrase
+(like double quotes in a search engine, e.g. *dense fog*) or for any of the
+words individually (*dense* or *fog*).
+
+Words around the node
+---------------------
+
+The concordance shows up to 10 words either side of the node (fewer,
+depending on word length and screen size). This is the :term:`co-text`. Click
+the **'in bk.'** button at the end of a row to see that occurrence in the
+full chapter.
+
+Working with the results
+------------------------
+
+* **Filter rows:** Keep only the rows that contain a given sequence of
+  letters, in the node or the co-text. This also works for punctuation.
+* **View as:** Switch between basic results, full metadata (with chapter,
+  paragraph and sentence numbers) and a distribution plot showing matches per
+  book.
+* **Sorting:** Click a column header to sort, and again to reverse the order.
+  Hold **Shift** while clicking more headers to sort by several columns.
+* **KWICGrouper:** Choose words to look for near the node. Lines containing
+  them move to the top and are coloured by the number of matches. See
+  :term:`KWICGrouper`.
+* **Manage tag columns:** Create your own tags, select concordance lines and
+  tick a tag to categorise them.
+
+.. help-only
+
+Further reading
+---------------
+
+`Concordance further readings <https://clic.readthedocs.io/en/latest/clicanalysis/concordance/index.html#use-case>`__

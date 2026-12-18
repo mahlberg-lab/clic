@@ -3,7 +3,7 @@ The CLiC corpora
 
 .. contents::
    :local:
-   :depth: 2
+   :depth: 1
 
 CLiC contains several pre-selected corpora of novels, which can be
 selected individually and combined freely for analysis in any of the
