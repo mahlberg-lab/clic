@@ -16,7 +16,7 @@
     "jquery": "^3.5.0",
     "nouislider": "^15.8.1",
     "nunjucks": "^3.2.4",
-    "papaparse": "^5.5.4",
+    "papaparse": "^5.7.1",
     "tom-select": "^2.4.3",
     "unidecode": "^1.1.0"
   },
